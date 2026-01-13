@@ -1,0 +1,5 @@
+{
+  "name": "WordJoy - 单词乐园",
+  "description": "专为小学生设计的单词复习工具，支持自定义单词录入、AI智能生成词库，通过翻牌记忆、拼写测试等游戏方式，让背单词变得轻松有趣。",
+  "requestFramePermissions": []
+}
